@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F9F7FB"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Judul -->
+    <TextView
+        android:text="📘 Petunjuk Penggunaan"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#6A1B9A"
+        android:background="#EDE7F6"
+        android:padding="14dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="2dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTintMode="src_over"
+        android:clipToOutline="true" />
+
+    <!-- Isi Petunjuk -->
+    <TextView
+        android:text="1️⃣ Jalankan aplikasi.\n\n2️⃣ Pilih menu 'Gaji Pegawai' untuk menghitung gaji.\n\n3️⃣ Isi data karyawan dengan lengkap.\n\n4️⃣ Tekan tombol 'Hitung Gaji' untuk melihat hasil perhitungan.\n\n5️⃣ Gunakan tombol 'Kembali' untuk kembali ke menu utama.\n\n6️⃣ Pilih menu 'Tentang' untuk informasi aplikasi.\n\n7️⃣ Tekan 'Exit' untuk menutup aplikasi."
+        android:textSize="16sp"
+        android:textColor="#4A148C"
+        android:background="#F3E5F5"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:elevation="2dp"
+        android:backgroundTintMode="src_over"
+        android:clipToOutline="true"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- Tombol Kembali -->
+    <Button
+        android:id="@+id/btnKembaliPetunjuk"
+        android:text="⬅️ Kembali ke Menu"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#BA68C8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="3dp"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="10dp"
+        android:textStyle="bold"
+        android:backgroundTintMode="src_over" />
+
+</LinearLayout>
